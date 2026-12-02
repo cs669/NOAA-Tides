@@ -22,4 +22,6 @@ A native Android app built with **Kotlin** and **Jetpack Compose** lives in its 
 - Saves recently selected stations for quick reuse
 - Groups forecasts into a seven day view
 - Interactive weekly tide curve chart with touch inspection
-- Summary cards for current tide height, station info, forecast span, and update time
+- Summary cards for current tide height, water temperature, station info, and update time
+- Water temperature from the station's NOAA sensor when it has one, or from a satellite sea surface model when it doesn't
+- Worldwide coastal towns too. Search any place name and pick a 🌍 result to get modeled tides, highs and lows, and water temperature from [Open-Meteo](https://open-meteo.com/). These are model numbers against mean sea level, so they're good for planning a beach day but not for navigation. Open-Meteo is free for non-commercial use with no API key
